@@ -236,5 +236,19 @@
     },
     "source_episode": "263",
     "updated_at": "2026-11-27T18:43:20+00:00"
+  },
+  "swqVa_VlGLc": {
+    "source_video_id": "swqVa_VlGLc",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-11-28T18:49:58+00:00",
+        "media_id": "CMyy7mALw2o",
+        "error": ""
+      }
+    },
+    "source_episode": "264",
+    "updated_at": "2026-11-28T18:49:58+00:00"
   }
 }
