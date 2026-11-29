@@ -306,5 +306,19 @@
     },
     "source_episode": "1223",
     "updated_at": "2026-11-28T18:44:18+00:00"
+  },
+  "GyobqLgryA0": {
+    "source_video_id": "GyobqLgryA0",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-11-29T18:51:54+00:00",
+        "media_id": "NOln-aMSJsc",
+        "error": ""
+      }
+    },
+    "source_episode": "1224",
+    "updated_at": "2026-11-29T18:51:54+00:00"
   }
 }
