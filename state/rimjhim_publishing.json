@@ -362,5 +362,19 @@
     },
     "source_episode": "410",
     "updated_at": "2026-11-29T18:50:38+00:00"
+  },
+  "rApOnRpIH5w": {
+    "source_video_id": "rApOnRpIH5w",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-11-30T18:46:35+00:00",
+        "media_id": "YleBH-8c6-Y",
+        "error": ""
+      }
+    },
+    "source_episode": "411",
+    "updated_at": "2026-11-30T18:46:35+00:00"
   }
 }
