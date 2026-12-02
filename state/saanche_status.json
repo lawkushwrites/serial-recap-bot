@@ -1,12 +1,12 @@
 {
   "show": "saanche",
-  "status": "success",
-  "date_ist": "2026-12-02",
-  "timestamp_ist": "2026-12-02 07:59:36 IST",
-  "source_video_id": "Krhd6LO6cpo",
-  "source_episode": "26",
-  "target_episode": "28",
-  "youtube_video_id": "XJa3zKNMNkw",
-  "error": "",
-  "log_tail": ""
+  "status": "failed",
+  "date_ist": "2026-12-03",
+  "timestamp_ist": "2026-12-03 00:21:44 IST",
+  "source_video_id": "iYidIBzuFTU",
+  "source_episode": "27",
+  "target_episode": "29",
+  "youtube_video_id": "",
+  "error": "YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n",
+  "log_tail": "try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n5/7 render\n   hook: 5s\n   s0: 10s\n   s1: 9s\n   s2: 10s\n   s3: 9s\n   s4: 8s\n   s5: 10s\n   s6: 9s\n   s7: 9s\n   s8: 9s\n   s9: 9s\n   s10: 8s\n   cliff: 5s\n   pred: 13s\n   outro: 10s\n   music: automatic background music (angry) -> auto_ambient_angry.m4a\n6/7 thumbnail + metadata\n    thumbnail art ok via deepai (try 1)\n   title: Saanche Darbar Ki Jai Dhyanu Bhagat Ki Amar Kahani Ep 29 (04 Dec) | परसों की कहानी + अनुमान | स्रो | 9 tags\n7/7 upload\n   mode: scheduled for 2026-12-03 12:30 PM IST (07:00 UTC)\nFAILED: YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n\n"
 }
