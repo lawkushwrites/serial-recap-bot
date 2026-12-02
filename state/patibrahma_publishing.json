@@ -306,5 +306,19 @@
     },
     "source_episode": "482",
     "updated_at": "2026-12-02T02:06:31+00:00"
+  },
+  "iSlETYQGPmk": {
+    "source_video_id": "iSlETYQGPmk",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-02T18:44:14+00:00",
+        "media_id": "kTfIgC_q9YE",
+        "error": ""
+      }
+    },
+    "source_episode": "483",
+    "updated_at": "2026-12-02T18:44:14+00:00"
   }
 }
