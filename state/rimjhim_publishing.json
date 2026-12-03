@@ -404,5 +404,19 @@
     },
     "source_episode": "413",
     "updated_at": "2026-12-03T03:49:39+00:00"
+  },
+  "fFEaoCZW_r0": {
+    "source_video_id": "fFEaoCZW_r0",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-03T18:45:43+00:00",
+        "media_id": "V2CoyZupogQ",
+        "error": ""
+      }
+    },
+    "source_episode": "414",
+    "updated_at": "2026-12-03T18:45:43+00:00"
   }
 }
