@@ -1,12 +1,12 @@
 {
   "show": "patibrahma",
-  "status": "no_new_episode",
-  "date_ist": "2026-12-03",
-  "timestamp_ist": "2026-12-03 09:11:40 IST",
-  "source_video_id": "",
-  "source_episode": "",
-  "target_episode": "",
+  "status": "failed",
+  "date_ist": "2026-12-04",
+  "timestamp_ist": "2026-12-04 00:52:40 IST",
+  "source_video_id": "b3Dj1J5A3J4",
+  "source_episode": "484",
+  "target_episode": "486",
   "youtube_video_id": "",
-  "error": "",
-  "log_tail": "== Pati Brahmachari | slot=10:00 IST | test=False | upload=True | publish_now=False\n1/7 find episode\n   uploads via RSS: 15\n   total uploads scanned (RSS + OAuth/API): 15\n   no new unseen full episode for this show right now\n"
+  "error": "YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n",
+  "log_tail": "   image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n5/7 render\n   hook: 7s\n   s0: 17s\n   s1: 16s\n   s2: 16s\n   s3: 13s\n   s4: 15s\n   s5: 15s\n   s6: 15s\n   s7: 15s\n   s8: 13s\n   s9: 14s\n   s10: 15s\n   s11: 14s\n   cliff: 7s\n   pred: 16s\n   outro: 10s\n   music: automatic background music (romantic) -> auto_ambient_romantic.m4a\n6/7 thumbnail + metadata\n    thumbnail art ok via deepai (try 1)\n   title: Pati Brahmachari Ep 486 (05 Dec) | परसों की कहानी + अनुमान | स्रोत Ep 484 रिकैप | 16 tags\n7/7 upload\n   mode: scheduled for 2026-12-04 10:00 AM IST (04:30 UTC)\nFAILED: YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n\n"
 }
