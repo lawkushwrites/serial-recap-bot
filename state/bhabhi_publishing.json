@@ -278,5 +278,19 @@
     },
     "source_episode": "80",
     "updated_at": "2026-12-02T02:24:35+00:00"
+  },
+  "mYQ2kCm5TJE": {
+    "source_video_id": "mYQ2kCm5TJE",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-03T03:47:53+00:00",
+        "media_id": "sPLbFsb-Epo",
+        "error": ""
+      }
+    },
+    "source_episode": "81",
+    "updated_at": "2026-12-03T03:47:53+00:00"
   }
 }
