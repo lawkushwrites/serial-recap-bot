@@ -348,5 +348,19 @@
     },
     "source_episode": "129",
     "updated_at": "2026-12-03T03:48:04+00:00"
+  },
+  "wZZsFl4RYZs": {
+    "source_video_id": "wZZsFl4RYZs",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-04T04:47:42+00:00",
+        "media_id": "qYGl1ZRa-1U",
+        "error": ""
+      }
+    },
+    "source_episode": "130",
+    "updated_at": "2026-12-04T04:47:42+00:00"
   }
 }
