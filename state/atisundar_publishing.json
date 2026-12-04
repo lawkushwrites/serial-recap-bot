@@ -362,5 +362,19 @@
     },
     "source_episode": "1227",
     "updated_at": "2026-12-03T03:53:54+00:00"
+  },
+  "fm87duZJj3s": {
+    "source_video_id": "fm87duZJj3s",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-04T04:46:01+00:00",
+        "media_id": "3oEzvaGjk6k",
+        "error": ""
+      }
+    },
+    "source_episode": "1228",
+    "updated_at": "2026-12-04T04:46:01+00:00"
   }
 }
