@@ -1,12 +1,12 @@
 {
   "show": "ishq",
-  "status": "success",
-  "date_ist": "2026-12-04",
-  "timestamp_ist": "2026-12-04 10:17:21 IST",
-  "source_video_id": "1XKnBHIP-pM",
-  "source_episode": "268",
-  "target_episode": "270",
-  "youtube_video_id": "3IGl64IID0M",
-  "error": "",
-  "log_tail": ""
+  "status": "failed",
+  "date_ist": "2026-12-05",
+  "timestamp_ist": "2026-12-05 00:27:18 IST",
+  "source_video_id": "jRX96R2EktE",
+  "source_episode": "269",
+  "target_episode": "271",
+  "youtube_video_id": "",
+  "error": "YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n",
+  "log_tail": "i (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n5/7 render\n   hook: 8s\n   s0: 11s\n   s1: 10s\n   s2: 10s\n   s3: 10s\n   s4: 10s\n   s5: 11s\n   s6: 10s\n   s7: 10s\n   s8: 9s\n   s9: 10s\n   s10: 10s\n   s11: 10s\n   cliff: 6s\n   pred: 14s\n   outro: 10s\n   music: automatic background music (tense) -> auto_ambient_tense.m4a\n6/7 thumbnail + metadata\n    thumbnail art ok via deepai (try 1)\n   title: Ishq Junooni Ep 271 (06 Dec) | परसों की कहानी + अनुमान | स्रोत Ep 269 रिकैप | 19 tags\n7/7 upload\n   mode: scheduled for 2026-12-05 09:00 AM IST (03:30 UTC)\nFAILED: YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n\n"
 }
