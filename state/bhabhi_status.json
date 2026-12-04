@@ -1,12 +1,12 @@
 {
   "show": "bhabhi",
-  "status": "failed",
+  "status": "success",
   "date_ist": "2026-12-04",
-  "timestamp_ist": "2026-12-04 03:19:38 IST",
+  "timestamp_ist": "2026-12-04 10:17:16 IST",
   "source_video_id": "lQr0ve5OBTg",
   "source_episode": "82",
   "target_episode": "84",
-  "youtube_video_id": "",
-  "error": "YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n",
-  "log_tail": "image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n5/7 render\n   hook: 11s\n   s0: 13s\n   s1: 13s\n   s2: 12s\n   s3: 13s\n   s4: 13s\n   s5: 12s\n   s6: 14s\n   s7: 14s\n   s8: 14s\n   s9: 13s\n   cliff: 6s\n   pred: 15s\n   outro: 10s\n   music: automatic background music (sad) -> auto_ambient_sad.m4a\n6/7 thumbnail + metadata\n    thumbnail art ok via deepai (try 1)\n   title: Hamari Bhabhi Number 1 Ep 84 (05 Dec) | परसों की कहानी + अनुमान | स्रोत Ep 82 रिकैप | 14 tags\n7/7 upload\n   mode: scheduled for 2026-12-04 03:00 PM IST (09:30 UTC)\nFAILED: YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n\n"
+  "youtube_video_id": "FtrE4X9YDsQ",
+  "error": "",
+  "log_tail": ""
 }
