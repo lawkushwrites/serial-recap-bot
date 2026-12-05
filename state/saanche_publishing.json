@@ -222,5 +222,19 @@
     },
     "source_episode": "29",
     "updated_at": "2026-12-04T18:47:23+00:00"
+  },
+  "_KlSJT_ia0k": {
+    "source_video_id": "_KlSJT_ia0k",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-05T18:48:15+00:00",
+        "media_id": "3vq9sBvxL8M",
+        "error": ""
+      }
+    },
+    "source_episode": "30",
+    "updated_at": "2026-12-05T18:48:15+00:00"
   }
 }
