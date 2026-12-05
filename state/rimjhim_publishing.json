@@ -418,5 +418,19 @@
     },
     "source_episode": "414",
     "updated_at": "2026-12-03T18:45:43+00:00"
+  },
+  "uhPPyAZ4LGM": {
+    "source_video_id": "uhPPyAZ4LGM",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-05T18:46:33+00:00",
+        "media_id": "OkrALTAiWMk",
+        "error": ""
+      }
+    },
+    "source_episode": "416",
+    "updated_at": "2026-12-05T18:46:33+00:00"
   }
 }
