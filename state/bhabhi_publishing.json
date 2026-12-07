@@ -320,5 +320,19 @@
     },
     "source_episode": "84",
     "updated_at": "2026-12-05T18:44:47+00:00"
+  },
+  "HJ-jOdHtlYA": {
+    "source_video_id": "HJ-jOdHtlYA",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-07T18:48:22+00:00",
+        "media_id": "lJag-e_kcIU",
+        "error": ""
+      }
+    },
+    "source_episode": "85",
+    "updated_at": "2026-12-07T18:48:22+00:00"
   }
 }
