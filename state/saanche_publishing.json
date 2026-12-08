@@ -250,5 +250,19 @@
     },
     "source_episode": "31",
     "updated_at": "2026-12-07T19:07:28+00:00"
+  },
+  "JMj-ZqtfE9A": {
+    "source_video_id": "JMj-ZqtfE9A",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-08T18:51:49+00:00",
+        "media_id": "IBJaOSfuglo",
+        "error": ""
+      }
+    },
+    "source_episode": "32",
+    "updated_at": "2026-12-08T18:51:49+00:00"
   }
 }
