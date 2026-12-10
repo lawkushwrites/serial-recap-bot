@@ -362,5 +362,19 @@
     },
     "source_episode": "273",
     "updated_at": "2026-12-09T18:46:35+00:00"
+  },
+  "tJkg2gBPewk": {
+    "source_video_id": "tJkg2gBPewk",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-10T19:11:21+00:00",
+        "media_id": "Nu2Q5pbtRQI",
+        "error": ""
+      }
+    },
+    "source_episode": "274",
+    "updated_at": "2026-12-10T19:11:21+00:00"
   }
 }
