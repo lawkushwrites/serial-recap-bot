@@ -446,5 +446,19 @@
     },
     "source_episode": "137",
     "updated_at": "2026-12-11T18:47:05+00:00"
+  },
+  "LEK72XMI_NY": {
+    "source_video_id": "LEK72XMI_NY",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-12T18:46:48+00:00",
+        "media_id": "YiwvpcRkOj4",
+        "error": ""
+      }
+    },
+    "source_episode": "138",
+    "updated_at": "2026-12-12T18:46:48+00:00"
   }
 }
