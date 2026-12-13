@@ -544,5 +544,19 @@
     },
     "source_episode": "1816",
     "updated_at": "2026-12-12T18:52:23+00:00"
+  },
+  "EHDGSqLDjEQ": {
+    "source_video_id": "EHDGSqLDjEQ",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-13T18:49:38+00:00",
+        "media_id": "c3K15NfVRAw",
+        "error": ""
+      }
+    },
+    "source_episode": "1817",
+    "updated_at": "2026-12-13T18:49:38+00:00"
   }
 }
