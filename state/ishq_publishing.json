@@ -404,5 +404,19 @@
     },
     "source_episode": "276",
     "updated_at": "2026-12-12T18:45:17+00:00"
+  },
+  "djww6Sx7_Rk": {
+    "source_video_id": "djww6Sx7_Rk",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-14T18:45:51+00:00",
+        "media_id": "FkHHX0CBt6c",
+        "error": ""
+      }
+    },
+    "source_episode": "277",
+    "updated_at": "2026-12-14T18:45:51+00:00"
   }
 }
