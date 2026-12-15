@@ -418,5 +418,19 @@
     },
     "source_episode": "91",
     "updated_at": "2026-12-14T18:47:23+00:00"
+  },
+  "TcxABH_NJOw": {
+    "source_video_id": "TcxABH_NJOw",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-15T18:49:41+00:00",
+        "media_id": "8DsViaRZj6o",
+        "error": ""
+      }
+    },
+    "source_episode": "92",
+    "updated_at": "2026-12-15T18:49:41+00:00"
   }
 }
