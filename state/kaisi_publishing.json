@@ -488,5 +488,19 @@
     },
     "source_episode": "140",
     "updated_at": "2026-12-15T18:46:58+00:00"
+  },
+  "SIF5pxNgckE": {
+    "source_video_id": "SIF5pxNgckE",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-17T18:50:56+00:00",
+        "media_id": "ExoAQWnw0H0",
+        "error": ""
+      }
+    },
+    "source_episode": "142",
+    "updated_at": "2026-12-17T18:50:56+00:00"
   }
 }
