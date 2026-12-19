@@ -544,5 +544,19 @@
     },
     "source_episode": "1243",
     "updated_at": "2026-12-18T18:51:29+00:00"
+  },
+  "Ya-tr9HFPKs": {
+    "source_video_id": "Ya-tr9HFPKs",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-19T18:50:32+00:00",
+        "media_id": "UCpOAMveoIg",
+        "error": ""
+      }
+    },
+    "source_episode": "1244",
+    "updated_at": "2026-12-19T18:50:32+00:00"
   }
 }
