@@ -502,5 +502,19 @@
     },
     "source_episode": "97",
     "updated_at": "2026-12-21T18:47:46+00:00"
+  },
+  "GvhK6NGikqM": {
+    "source_video_id": "GvhK6NGikqM",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-22T18:46:20+00:00",
+        "media_id": "kYu7EpsQEp4",
+        "error": ""
+      }
+    },
+    "source_episode": "98",
+    "updated_at": "2026-12-22T18:46:20+00:00"
   }
 }
