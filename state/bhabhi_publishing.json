@@ -516,5 +516,19 @@
     },
     "source_episode": "98",
     "updated_at": "2026-12-22T18:46:20+00:00"
+  },
+  "JCeu34R-rjo": {
+    "source_video_id": "JCeu34R-rjo",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-23T18:48:13+00:00",
+        "media_id": "rsYLHGZ9tTE",
+        "error": ""
+      }
+    },
+    "source_episode": "99",
+    "updated_at": "2026-12-23T18:48:13+00:00"
   }
 }
