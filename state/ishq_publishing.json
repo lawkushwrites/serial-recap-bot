@@ -530,5 +530,19 @@
     },
     "source_episode": "285",
     "updated_at": "2026-12-23T18:55:20+00:00"
+  },
+  "bMzuOIzHqTY": {
+    "source_video_id": "bMzuOIzHqTY",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-24T18:47:13+00:00",
+        "media_id": "6EKlFBGe724",
+        "error": ""
+      }
+    },
+    "source_episode": "286",
+    "updated_at": "2026-12-24T18:47:13+00:00"
   }
 }
