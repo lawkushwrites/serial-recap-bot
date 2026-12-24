@@ -698,5 +698,19 @@
     },
     "source_episode": "1827",
     "updated_at": "2026-12-23T18:48:49+00:00"
+  },
+  "Hx4YAVT1EKg": {
+    "source_video_id": "Hx4YAVT1EKg",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-24T18:46:43+00:00",
+        "media_id": "-fdFbMN8pNw",
+        "error": ""
+      }
+    },
+    "source_episode": "1828",
+    "updated_at": "2026-12-24T18:46:43+00:00"
   }
 }
