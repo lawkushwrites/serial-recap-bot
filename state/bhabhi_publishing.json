@@ -544,5 +544,19 @@
     },
     "source_episode": "100",
     "updated_at": "2026-12-24T18:47:48+00:00"
+  },
+  "MK7Mwc8Tkn8": {
+    "source_video_id": "MK7Mwc8Tkn8",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-25T18:51:14+00:00",
+        "media_id": "8dBBSucHIcU",
+        "error": ""
+      }
+    },
+    "source_episode": "101",
+    "updated_at": "2026-12-25T18:51:14+00:00"
   }
 }
