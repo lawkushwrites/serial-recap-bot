@@ -698,5 +698,19 @@
     },
     "source_episode": "435",
     "updated_at": "2026-12-24T18:58:40+00:00"
+  },
+  "DealFoDg3zg": {
+    "source_video_id": "DealFoDg3zg",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-25T18:48:54+00:00",
+        "media_id": "0QLKXVQu7FE",
+        "error": ""
+      }
+    },
+    "source_episode": "436",
+    "updated_at": "2026-12-25T18:48:54+00:00"
   }
 }
