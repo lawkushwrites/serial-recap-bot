@@ -712,5 +712,19 @@
     },
     "source_episode": "436",
     "updated_at": "2026-12-25T18:48:54+00:00"
+  },
+  "WSw8H_kcfkk": {
+    "source_video_id": "WSw8H_kcfkk",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-26T18:49:39+00:00",
+        "media_id": "NJK69cfGJHU",
+        "error": ""
+      }
+    },
+    "source_episode": "437",
+    "updated_at": "2026-12-26T18:49:39+00:00"
   }
 }
