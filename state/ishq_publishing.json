@@ -558,5 +558,19 @@
     },
     "source_episode": "287",
     "updated_at": "2026-12-25T18:50:15+00:00"
+  },
+  "q-P8Y_58smU": {
+    "source_video_id": "q-P8Y_58smU",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-26T19:02:33+00:00",
+        "media_id": "WYPz0MPVIlk",
+        "error": ""
+      }
+    },
+    "source_episode": "288",
+    "updated_at": "2026-12-26T19:02:33+00:00"
   }
 }
