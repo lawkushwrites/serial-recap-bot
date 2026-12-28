@@ -656,5 +656,19 @@
     },
     "source_episode": "1252",
     "updated_at": "2026-12-27T19:00:15+00:00"
+  },
+  "gGLlzlPHVFM": {
+    "source_video_id": "gGLlzlPHVFM",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-28T18:47:38+00:00",
+        "media_id": "pMICWHhArTE",
+        "error": ""
+      }
+    },
+    "source_episode": "1253",
+    "updated_at": "2026-12-28T18:47:38+00:00"
   }
 }
