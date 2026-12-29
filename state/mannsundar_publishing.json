@@ -768,5 +768,19 @@
     },
     "source_episode": "1832",
     "updated_at": "2026-12-28T18:45:11+00:00"
+  },
+  "JUU49SpgHjU": {
+    "source_video_id": "JUU49SpgHjU",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-29T18:48:08+00:00",
+        "media_id": "_FIWfwoQIV8",
+        "error": ""
+      }
+    },
+    "source_episode": "1833",
+    "updated_at": "2026-12-29T18:48:08+00:00"
   }
 }
