@@ -768,5 +768,19 @@
     },
     "source_episode": "440",
     "updated_at": "2026-12-29T18:49:37+00:00"
+  },
+  "Pw3rSTfS8rw": {
+    "source_video_id": "Pw3rSTfS8rw",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-30T18:47:16+00:00",
+        "media_id": "1fo1Ex3eL5Q",
+        "error": ""
+      }
+    },
+    "source_episode": "441",
+    "updated_at": "2026-12-30T18:47:16+00:00"
   }
 }
