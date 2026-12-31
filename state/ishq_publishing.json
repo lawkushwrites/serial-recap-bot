@@ -614,5 +614,19 @@
     },
     "source_episode": "291",
     "updated_at": "2026-12-30T18:48:06+00:00"
+  },
+  "XUb4kI23dFI": {
+    "source_video_id": "XUb4kI23dFI",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2026-12-31T18:48:49+00:00",
+        "media_id": "m3b1olNPpQA",
+        "error": ""
+      }
+    },
+    "source_episode": "292",
+    "updated_at": "2026-12-31T18:48:49+00:00"
   }
 }
