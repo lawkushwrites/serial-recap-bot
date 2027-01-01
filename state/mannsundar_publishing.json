@@ -810,5 +810,19 @@
     },
     "source_episode": "1835",
     "updated_at": "2026-12-31T19:08:42+00:00"
+  },
+  "cPnApg4nNQ0": {
+    "source_video_id": "cPnApg4nNQ0",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2027-01-01T18:56:40+00:00",
+        "media_id": "ZZwHSosCTCo",
+        "error": ""
+      }
+    },
+    "source_episode": "1836",
+    "updated_at": "2027-01-01T18:56:40+00:00"
   }
 }
