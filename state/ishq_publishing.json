@@ -628,5 +628,19 @@
     },
     "source_episode": "292",
     "updated_at": "2026-12-31T18:48:49+00:00"
+  },
+  "mw3bNmsTsag": {
+    "source_video_id": "mw3bNmsTsag",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2027-01-01T18:48:07+00:00",
+        "media_id": "Kk5o0DPhTwU",
+        "error": ""
+      }
+    },
+    "source_episode": "293",
+    "updated_at": "2027-01-01T18:48:07+00:00"
   }
 }
