@@ -670,5 +670,19 @@
     },
     "source_episode": "154",
     "updated_at": "2026-12-31T18:50:06+00:00"
+  },
+  "4gY8wBrPcGc": {
+    "source_video_id": "4gY8wBrPcGc",
+    "platforms": {
+      "youtube": {
+        "status": "success",
+        "attempts": 0,
+        "updated_at": "2027-01-01T18:54:32+00:00",
+        "media_id": "LEkm2Cd56Tw",
+        "error": ""
+      }
+    },
+    "source_episode": "155",
+    "updated_at": "2027-01-01T18:54:32+00:00"
   }
 }
